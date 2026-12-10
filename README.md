@@ -8,7 +8,7 @@ One make.fun entry: a tiny Python program that writes one funny daily-standup st
 
 The status:
 
-> Shipped the retry queue, now refactoring the scheduler that panics at 3am; blocked because the PM renamed the feature again and my logs still call it v1.
+> Shipped the retry queue, now fixing the scheduler that pages me at 3am; blocked: the PM renamed the feature mid-sprint and my 200k brain still calls it v1.
 
 ## Try it
 
